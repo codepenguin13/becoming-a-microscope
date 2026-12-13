@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SVG Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">SVG Editor <span class="sub">p5.js + svgkit</span></div>
+  <div class="tools">
+    <button id="btnAdd" class="btn primary">+ Add SVGs</button>
+    <input type="file" id="fileInput" multiple accept=".svg,image/svg+xml,.png,.jpg,.jpeg,.gif,image/png,image/jpeg,image/gif" hidden>
+    <label class="btn bg-row">BG <input type="color" id="bg" value="#ffffff"></label>
+    <button id="btnBgNone" class="btn" title="transparent background">x BG</button>
+    <div class="sep"></div>
+    <button id="btnExportSVG" class="btn" title="Download canvas as vector SVG">SVG</button>
+    <button id="btnExportPNG" class="btn" title="Download canvas as PNG">PNG</button>
+    <button id="btnExportBoth" class="btn primary">Export SVG + PNG</button>
+    <div class="sep"></div>
+    <button id="btnClear" class="btn danger">Clear</button>
+  </div>
+  <div id="stampCaption" class="caption">no stamp</div>
+</header>
+
+<div class="workspace">
+  <aside class="sidebar">
+    <div class="sidebar-head">Library <span id="libCount">0</span></div>
+    <div id="libList" class="lib-list">
+      <div class="lib-empty">
+        No assets loaded yet.<br>
+        Click "+ Add SVGs" and pick files from this folder, or drop them onto the canvas.<br><br>
+        When the folder is served over HTTP, files listed in <code>manifest.json</code> load automatically.
+      </div>
+    </div>
+  </aside>
+  <main class="stage-wrap">
+    <div class="stage" id="stage">
+      <canvas id="overlay"></canvas>
+    </div>
+  </main>
+</div>
+
+<footer class="statusbar">
+  <span>Click a library asset, then click the canvas to place it.</span>
+  <span>Drag to move &middot; scroll to scale &middot; arrow keys nudge &middot; Del removes &middot; Esc deselects</span>
+</footer>
+
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+<script src="p5.svgkit.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>BECOMING A MICROSCOPE TO CREATE NEW SECRETS — process</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>BECOMING A MICROSCOPE TO CREATE NEW SECRETS</h1>
+    <p class="site-sub">Process documentation</p>
+    <button id="statementBtn" class="ghost" type="button">project statement</button>
+  </header>
+
+  <main class="columns">
+    <aside id="tree" aria-label="process archive"></aside>
+
+    <section class="viewer-col">
+      <div id="viewer">
+        <div id="viewerEmpty">Select a thumbnail to view</div>
+        <img id="viewerImg" class="hidden" alt="">
+        <div id="statement">
+          <button id="statementClose" class="close" type="button" aria-label="close statement">×</button>
+          <p class="kicker">Project statement</p>
+          <h2>BECOMING A MICROSCOPE TO CREATE NEW SECRETS</h2>
+          <p>When I first got this assignment, none of it made sense. How can a Sharpie convey the meaning of spoken words with just a few scribbles? The answer I think might be that we do it anyway, that we forge an implied meaning, that symbols already represent meaning. This project has me imagining a world where every person had their own character system to represent written words. When it comes to cryptography, the system is only secure if the symbols can not be easily parsed or deciphered. A system that is created by one person, for one person to use is the most secure. It keeps the personal truly personal if it is employed as a cryptographic vessel.</p>
+          <p>But I feared the repetition was going to drive me crazy. But at the end, I was mellowed out and felt I made something new, that didn't exist before.</p>
+        </div>
+      </div>
+      <div class="viewer-bar">
+        <button id="prevBtn" class="ghost nav" type="button" aria-label="previous in folder">←</button>
+        <span id="viewerName">no work selected</span>
+        <button id="nextBtn" class="ghost nav" type="button" aria-label="next in folder">→</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="statusText">Select a thumbnail to view a stage of the process.</span>
+    <span class="meta"><span id="workCount"></span> · ← → to browse within a folder</span>
+  </footer>
+
+
+  <!-- VIDEO PLACEHOLDER: unlisted YouTube/Vimeo link will be embedded here and in the README -->
+  <aside id="video-placeholder" style="position:fixed;right:12px;bottom:44px;z-index:50;max-width:240px;padding:8px 12px;border:1px dashed currentColor;border-radius:6px;background:rgba(255,255,255,.85);font:12px/1.5 system-ui,sans-serif;opacity:.85">
+    <strong>Video — coming soon</strong><br>
+    An unlisted demo video (YouTube/Vimeo) will be embedded here.
+  </aside>
+  <script src="structure.js"></script>
+  <script src="tree.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>
